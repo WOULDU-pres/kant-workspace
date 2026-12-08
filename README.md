@@ -7,6 +7,7 @@
 | `l5/` | 5강 Python 미션, 게임, 도전 과제 |
 | `l6/` | 6강 NumPy 게임 N01~N06, 심화 게임 N07~N16 |
 | `l7/` | 7강 C++ 빌드 실습(g++, CMake). 순서는 `l7/README.md` |
+| `l8/` | 8강 C++ 게임 X01~X12. `x01.cpp`를 고치고 `X01.ipynb`의 `lab.cpp("X01")`로 빌드와 실행을 한다. `kant/robot.hpp`는 로봇 헤더 |
 | `wheels/` | 시뮬레이터 kantlab 설치 파일 |
 
 ## 받기와 업데이트
