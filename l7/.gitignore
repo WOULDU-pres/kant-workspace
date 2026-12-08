@@ -1,0 +1,5 @@
+# 빌드하면 생기는 파일
+*.o
+build/
+01_single_file/stop_distance
+02_multi_file/stop_distance
