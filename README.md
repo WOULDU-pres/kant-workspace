@@ -4,10 +4,9 @@
 
 | 폴더 | 내용 |
 |---|---|
-| `l5/` | 5강 Python 미션, 게임, 도전 과제 |
-| `l6/` | 6강 NumPy 게임 N01~N06, 심화 게임 N07~N16 |
+| `l5/` | 5강 Python 게임 G01~G16 |
+| `l6/` | 6강 NumPy 게임 N01~N04, N07, N17 |
 | `l7/` | 7강 C++ 빌드 실습(g++, CMake). 순서는 `l7/README.md` |
-| `l8/` | 8강 C++ 게임 X01~X12. `x01.cpp`를 고치고 `X01.ipynb`의 `lab.cpp("X01")`로 빌드와 실행을 한다. `kant/robot.hpp`는 로봇 헤더 |
 | `oop/` | 5강 클래스와 객체지향 복습(12/10 오후). `01_class_examples.ipynb` 수업 예제와 실습 A, B, `02_distance_monitor.ipynb` 실습 C 1~3단계 |
 | `wheels/` | 시뮬레이터 kantlab 설치 파일 |
 
